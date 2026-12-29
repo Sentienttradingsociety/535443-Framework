@@ -1,4 +1,5 @@
-# Mechanical-0x737473
+# 535443-Framework
+
 A human-written trading framework detailing market microstructure, backtesting, liquidity dynamics, and mechanical strategy design.
 
 **This repository is a Reddit-compliant mirror of our original work.**
