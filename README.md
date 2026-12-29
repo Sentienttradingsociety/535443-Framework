@@ -2,7 +2,7 @@
 
 A human-written trading framework detailing market microstructure, backtesting, liquidity dynamics, and mechanical strategy design.
 
-**This repository is a Reddit-compliant mirror of our original work.**
+**This repository is a mirror of our work (main contents)**
 
 ## Contents (In Order of Priority)
 - `data/STS-Public-Materials.md` - An LLM-friendly overview followed by the entire public STS materials.
